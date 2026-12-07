@@ -1,5 +1,6 @@
 ---
 title: 'Florian Imdahl · Photography'
+description: 'Photography by Florian Imdahl'
 ---
 
 ![Steel bridge at night in fog, lit by a row of glowing yellow globe lamps, with a lone figure in the distance](/img/photography/hope.jpg)
