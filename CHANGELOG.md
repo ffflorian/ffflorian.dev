@@ -1,3 +1,15 @@
+## [1.3.13](https://github.com/ffflorian/ffflorian.dev/compare/v1.3.12...v1.3.13) (2026-12-07)
+
+### Bug Fixes
+
+* Add description for link previews ([#349](https://github.com/ffflorian/ffflorian.dev/issues/349)) ([544a317](https://github.com/ffflorian/ffflorian.dev/commit/544a317ca142752caa27d4b506c22ed9e092d8f0))
+
+### Miscellaneous Chores
+
+* **deps:** update Hugo modules ([#347](https://github.com/ffflorian/ffflorian.dev/issues/347)) ([99463e2](https://github.com/ffflorian/ffflorian.dev/commit/99463e2078ffb31f30e6f44554aa8822c1905317))
+* **deps:** update Hugo modules ([#348](https://github.com/ffflorian/ffflorian.dev/issues/348)) ([e1eebb5](https://github.com/ffflorian/ffflorian.dev/commit/e1eebb55aa72369ac647e1185eae2ea6a0c16973))
+* **deps:** update Hugo modules ([#350](https://github.com/ffflorian/ffflorian.dev/issues/350)) ([0a9d985](https://github.com/ffflorian/ffflorian.dev/commit/0a9d98514d254646474a3a2371b24fdfc26facfb))
+
 ## [1.3.12](https://github.com/ffflorian/ffflorian.dev/compare/v1.3.11...v1.3.12) (2026-11-26)
 
 ### Bug Fixes
