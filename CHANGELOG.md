@@ -1,3 +1,9 @@
+## [1.3.14](https://github.com/ffflorian/ffflorian.dev/compare/v1.3.13...v1.3.14) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** Bump nginx to 1.31.11 ([831356c](https://github.com/ffflorian/ffflorian.dev/commit/831356cd8d27cdc43a99d8e5efc01d01468e16d3))
+
 ## [1.3.13](https://github.com/ffflorian/ffflorian.dev/compare/v1.3.12...v1.3.13) (2026-12-07)
 
 ### Bug Fixes
