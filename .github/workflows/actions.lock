@@ -23,7 +23,7 @@ workflows:
         - 'hadolint/hadolint-action@v3.5.0'
         - 'peaceiris/actions-hugo@v3.3.0'
     '.github/workflows/rebuild.yml':
-        - 'ffflorian/actions@v1.31.0'
+        - 'ffflorian/actions@v1.31.1'
 dependencies:
     'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd':
         ref: 'v6.0.2'
@@ -121,9 +121,9 @@ dependencies:
             - 'docker/login-action@650006c6eb7dba73a995cc03b0b2d7f5ca915bee'
             - 'docker/metadata-action@80c7e94dd9b9319bd5eb7a0e0fe9291e23a2a2e9'
             - 'peaceiris/actions-hugo@75d2e84710de30f6ff7268e08f310b60ef14033f'
-    'ffflorian/actions@v1.31.0':
-        ref: 'v1.31.0'
-        commit: 'sha1-479e792b96cbe014b1ffbedea998018533b3e8a4'
+    'ffflorian/actions@v1.31.1':
+        ref: 'v1.31.1'
+        commit: 'sha1-fd5ad476a1a1e64de1f8e64506dfce53652bc31c'
         owner_id: 5497598
         repo_id: 1197109163
         uses:
