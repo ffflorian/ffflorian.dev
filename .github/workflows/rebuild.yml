@@ -16,7 +16,7 @@ jobs:
       packages: write
     runs-on: ubuntu-latest
     steps:
-      - uses: ffflorian/actions/docker-image-rebuild@v1.31.0
+      - uses: ffflorian/actions/docker-image-rebuild@v1.31.1
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy
-        uses: ffflorian/actions/coolify-deploy@v1.31.0
+        uses: ffflorian/actions/coolify-deploy@v1.31.1
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           domain: ${{ secrets.COOLIFY_DOMAIN }}
